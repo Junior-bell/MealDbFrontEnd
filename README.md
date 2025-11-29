@@ -198,10 +198,3 @@ the aim was to make something you can **explain confidently** in any interview:
 ➡ Fast
 ➡ Well-structured
 ➡ Modern
-
-If you want, I can add:
-
-* Screenshot section
-* Live demo GIF
-* Deployment guide
-* Instructions for building production version
