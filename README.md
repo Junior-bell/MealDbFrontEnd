@@ -171,30 +171,3 @@ Make sure backend is also running:
 ```
 http://localhost:8080
 ```
-
----
-
-# 🎯 Why This Frontend Is Good for Submissions
-
-* Clean project structure
-* Very easy to understand
-* Professional looking UI
-* Looks modern (Tailwind + minimal design)
-* Handles errors gracefully
-* Uses React Router for proper navigation
-* Fully connected to backend
-
-This frontend combined with the backend shows full-stack ability clearly.
-
----
-
-# 💬 Final Note
-
-The aim was not to make a flashy UI;
-the aim was to make something you can **explain confidently** in any interview:
-
-➡ Clean
-➡ Logical
-➡ Fast
-➡ Well-structured
-➡ Modern
